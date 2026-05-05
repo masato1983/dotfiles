@@ -31,11 +31,22 @@ else
     echo "Error: File ~/Glide/.gitconfig already exists."
 fi
 
-# zsh
-if [ ! -f ~/.zshrc ]; then
-    ln -s ~/.dotfiles/zsh/.zshrc ~/.zshrc
+# zsh - .zshenv
+if [ ! -f ~/.zshenv ]; then
+    ln -s ~/.dotfiles/zsh/.zshenv ~/.zshenv
 else
-    echo "Error: File ~/.zshrc already exists."
+    echo "Error: File ~/.zshenv already exists."
+fi
+
+# zsh - ZDOTDIR
+if [ ! -d ~/.config ]; then
+    mkdir -p ~/.config
+fi
+
+if [ ! -e ~/.config/zsh ]; then
+    ln -s ~/.dotfiles/zsh ~/.config/zsh
+else
+    echo "Error: File or directory ~/.config/zsh already exists."
 fi
 
 # bat
@@ -73,41 +84,6 @@ if [ ! -d ~/.config/sesh ]; then
     ln -s ~/.dotfiles/sesh ~/.config/sesh
 else
     echo "Error: Directory ~/.config/sesh already exists."
-fi
-
-# oh-my-zsh - alias.zsh
-if [ ! -f ~/.oh-my-zsh/custom/alias.zsh ]; then
-    ln -s ~/.dotfiles/oh-my-zsh/custom/alias.zsh ~/.oh-my-zsh/custom/alias.zsh
-else
-    echo "Error: File ~/.oh-my-zsh/custom/alias.zsh already exists."
-fi
-
-# oh-my-zsh - bindkey.zsh
-if [ ! -f ~/.oh-my-zsh/custom/bindkey.zsh ]; then
-    ln -s ~/.dotfiles/oh-my-zsh/custom/bindkey.zsh ~/.oh-my-zsh/custom/bindkey.zsh
-else
-    echo "Error: File ~/.oh-my-zsh/custom/bindkey.zsh already exists."
-fi
-
-# oh-my-zsh - functions.zsh
-if [ ! -f ~/.oh-my-zsh/custom/functions.zsh ]; then
-    ln -s ~/.dotfiles/oh-my-zsh/custom/functions.zsh ~/.oh-my-zsh/custom/functions.zsh
-else
-    echo "Error: File ~/.oh-my-zsh/custom/functions.zsh already exists."
-fi
-
-# oh-my-zsh - options.zsh
-if [ ! -f ~/.oh-my-zsh/custom/options.zsh ]; then
-    ln -s ~/.dotfiles/oh-my-zsh/custom/options.zsh ~/.oh-my-zsh/custom/options.zsh
-else
-    echo "Error: File ~/.oh-my-zsh/custom/options.zsh already exists."
-fi
-
-# oh-my-zsh - path.zsh
-if [ ! -f ~/.oh-my-zsh/custom/path.zsh ]; then
-    ln -s ~/.dotfiles/oh-my-zsh/custom/path.zsh ~/.oh-my-zsh/custom/path.zsh
-else
-    echo "Error: File ~/.oh-my-zsh/custom/path.zsh already exists."
 fi
 
 # nvim
