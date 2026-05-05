@@ -25,8 +25,5 @@ if command -v jj >/dev/null 2>&1; then
   source <(jj util completion zsh)
 fi
 
-# Added by Antigravity
-export PATH="/Users/masato/.antigravity/antigravity/bin:$PATH"
-
 # Safe-chain
 [[ -r ~/.safe-chain/scripts/init-posix.sh ]] && source ~/.safe-chain/scripts/init-posix.sh

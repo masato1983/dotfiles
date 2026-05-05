@@ -8,3 +8,6 @@ export PATH="/Applications/MAMP/Library/bin/mysql80/bin:$PATH"
 
 # /usr/local/sbin
 export PATH="/usr/local/sbin:$PATH"
+
+# Antigravity
+export PATH="$HOME/.antigravity/antigravity/bin:$PATH"
