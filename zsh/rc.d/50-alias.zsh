@@ -76,7 +76,8 @@ alias tree-all='tree -a -I .git'
 alias tree-all-links='tree -a -l -I .git'
 
 # git
-alias gc='git commit'
+alias gst='git status'
+alias gc='git commit --verbose'
 alias gaa='git add --all'
 alias gcpn='git cherry-pick --no-commit'
 
