@@ -1,7 +1,6 @@
 # general
 alias cl='clear'
 alias e='exit'
-alias s='source ~/.zshrc'
 
 # cd
 alias home='cd ~/'
@@ -10,6 +9,7 @@ alias dotfiles='cd ~/.dotfiles'
 alias kapture='cd ~/Movies/Kaptures'
 alias trash='cd ~/.local/share/Trash'
 alias icloud='cd ~/Library/Mobile\ Documents/com~apple~CloudDocs'
+alias mamp='cd /Applications/MAMP'
 
 # echo
 alias exitcode='echo $?'
@@ -22,6 +22,7 @@ alias -g B='| bat'
 alias -g C='| pbcopy'
 alias -g F='| fzf'
 alias -g G='| grep'
+alias -g GE='| grep -E'
 alias -g H='| head'
 alias -g L='| wc -l'
 alias -g LESS='| less'
@@ -30,19 +31,11 @@ alias -g T='| tail'
 alias -g U='| uniq'
 alias -g X='| xargs'
 
-# 先頭と末尾の空白を削除し、連続する空白を1つに置き換え
-alias trim="awk '{\$1=\$1;print}'"
-
 # cp
 alias cpf='cp -vi'
 alias cpfp='cp -vip'
 alias cpdir='cp -viR'
 alias cpdirp='cp -vipR'
-
-# fzf
-alias fpb="fzf --preview 'bat --color=always {}' | tee >(pbcopy)"
-alias fvim="fzf --preview 'bat --color=always {}' | xargs nvim"
-alias fga="fzf --preview 'bat --color=always {}' | xargs git add"
 
 # rm
 alias rm='rm -i'
@@ -71,12 +64,7 @@ alias view='nvim -R'
 # tmux
 alias t='tmux'
 alias tl='tmux ls'
-alias tsl='l /tmp/tmux-501'
 alias td='tmux detach'
-alias tas='tmux attach-session -t'
-alias tls='tmux list-sessions || tmux ls'
-alias tns='tmux new-session -s'
-alias tks='tmux kill-session -t'
 
 # ripgrep
 alias rgh='rg --hidden --glob "!.git" --glob "!package-lock.json"'
@@ -86,6 +74,11 @@ alias rghl='rg --hidden --files-with-matches --glob "!.git" --glob "!package-loc
 # tree
 alias tree-all='tree -a -I .git'
 alias tree-all-links='tree -a -l -I .git'
+
+# git
+alias gc='git commit'
+alias gaa='git add --all'
+alias gcpn='git cherry-pick --no-commit'
 
 # github cli
 alias ghb='gh browse'
@@ -99,16 +92,6 @@ alias lg='lazygit'
 # exa
 alias l='eza --all --long --git --octal-permissions --no-user --icons=auto --color=always --color-scale=all --sort=modified --time-style=relative'
 alias lt='eza --all --long --git --octal-permissions --no-user --icons=auto --color=always --color-scale=all --sort=modified --time-style=relative --tree --level=2 --ignore-glob=".git|node_modules"'
-
-# clipboard
-alias tolower="pbpaste | tr '[:upper:]' '[:lower:]' | pbcopy"
-alias toupper="pbpaste | tr '[:lower:]' '[:upper:]' | pbcopy"
-
-# identify
-alias dis="identify -format 'サイズ: %b ピクセル寸法: %wx%h\n'"
-
-# history
-alias history='fc -li 1'
 
 # gsed (GNU sed)
 alias sed-empty='gsed -i "/^$/d"'                               # 空行を削除
@@ -127,3 +110,6 @@ alias sed-first='gsed -i "1!d"'                                 # 最初の行�
 alias sed-last='gsed -i "$!d"'                                  # 最後の行のみ残す
 alias sed-nocolor='gsed -i "s/\x1b\[[0-9;]*m//g"'               # ANSIカラーコードを削除
 alias sed-crlf='gsed -i "s/\r$//"'                              # CRLF を LF に変換
+
+# history
+alias history='fc -li 1'

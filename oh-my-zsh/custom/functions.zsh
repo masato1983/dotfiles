@@ -1,17 +1,5 @@
-# [Sesh keybing](https://github.com/joshmedeski/sesh?tab=readme-ov-file#zsh-keybind)
-function sesh-sessions() {
-	{
-		exec </dev/tty
-		exec <&1
-		local session
-		session=$(sesh list -t -c | fzf --height 40% --reverse --border-label ' sesh ' --border --prompt '⚡  ')
-		[[ -z "$session" ]] && return
-		sesh connect $session
-	}
-}
-
-# ディレクトリの再帰コピー（rsync版）
-# 使用例: syncdir /path/to/source /path/to/target
+# Recursively copy a directory (rsync version)
+# Example: syncdir /path/to/source /path/to/target
 function syncdir {
 	if [[ $# -ne 2 ]]; then
 		echo "Usage: syncdir <source_dir> <target_dir>"
@@ -43,8 +31,8 @@ function syncdir {
 	fi
 }
 
-# ディレクトリの再帰コピー（cp版）
-# 使用例: cpmerge /path/to/source /path/to/target
+# Recursively copy a directory (cp version)
+# Example: cpmerge /path/to/source /path/to/target
 function cpmerge {
 	if [[ $# -ne 2 ]]; then
 		echo "Usage: cpmerge <source_dir> <target_dir>"
