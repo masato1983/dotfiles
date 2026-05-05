@@ -12,3 +12,8 @@
 # @see https://github.com/Homebrew/homebrew-bundle/pull/552
 # @see https://github.com/Homebrew/homebrew-bundle/issues/1188
 Brewfile.lock.json
+
+# sesh の設定ファイル `sesh.toml` には個人ごとに異なるプロジェクト情報が含まれるため、
+# リポジトリでは管理しません。
+# 設定例は `sesh/sesh.toml.example` を参照してください。
+sesh/sesh.toml

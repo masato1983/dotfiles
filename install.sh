@@ -62,6 +62,19 @@ else
     echo "Error: File ~/.tmux.conf already exists."
 fi
 
+# sesh
+# `~/.dotfiles/sesh/sesh.toml` は `.gitignore` で除外されているため、
+# 初回セットアップ時は `sesh.toml.example` をコピーして作成してください。
+if [ ! -d ~/.config/sesh ]; then
+    if [ ! -f ~/.dotfiles/sesh/sesh.toml ]; then
+        cp ~/.dotfiles/sesh/sesh.toml.example ~/.dotfiles/sesh/sesh.toml
+        echo "Info: Created ~/.dotfiles/sesh/sesh.toml from sesh.toml.example. Please edit it as needed."
+    fi
+    ln -s ~/.dotfiles/sesh ~/.config/sesh
+else
+    echo "Error: Directory ~/.config/sesh already exists."
+fi
+
 # oh-my-zsh - alias.zsh
 if [ ! -f ~/.oh-my-zsh/custom/alias.zsh ]; then
     ln -s ~/.dotfiles/oh-my-zsh/custom/alias.zsh ~/.oh-my-zsh/custom/alias.zsh
