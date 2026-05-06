@@ -76,10 +76,12 @@ alias tree-all='tree -a -I .git'
 alias tree-all-links='tree -a -l -I .git'
 
 # git
-alias gst='git status'
 alias gc='git commit --verbose'
 alias gaa='git add --all'
 alias gcpn='git cherry-pick --no-commit'
+alias gst='git status'
+alias gswm='git switch main'
+alias gswd='git switch develop'
 
 # github cli
 alias ghb='gh browse'
