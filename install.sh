@@ -93,6 +93,13 @@ else
     echo "Error: Directory ~/.config/nvim already exists."
 fi
 
+# lazygit
+if [ ! -e ~/.config/lazygit ]; then
+    ln -s ~/.dotfiles/lazygit ~/.config/lazygit
+else
+    echo "Error: File or directory ~/.config/lazygit already exists."
+fi
+
 # nvm
 if [ ! -f ~/.nvm/default-packages ]; then
     ln -s ~/.dotfiles/nvm/default-packages ~/.nvm/default-packages
