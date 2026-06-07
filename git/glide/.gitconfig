@@ -1,7 +1,7 @@
 [user]
 	name = Masato Furuta
 	email = furuta@glide.co.jp
-    signingkey = /Users/masato/.ssh/id_ed25519_github_furuta_glide.pub
+    signingkey = /Users/masato/.ssh/id_ed25519_github_glide_signing.pub
 
 [url "git@github-glide"]
     insteadOf = git@github.com
