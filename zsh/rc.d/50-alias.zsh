@@ -3,6 +3,8 @@ alias cl='clear'
 alias e='exit'
 
 # cd
+alias ..='cd ..'
+alias ...='cd ../..'
 alias home='cd ~/'
 alias download='cd ~/Download'
 alias dotfiles='cd ~/.dotfiles'
@@ -76,10 +78,18 @@ alias tree-all='tree -a -I .git'
 alias tree-all-links='tree -a -l -I .git'
 
 # git
+alias gb='git branch'
+alias gba='git branch -a'
+alias gbD='git branch -D'
+alias gbm='git branch -m'
 alias gc='git commit --verbose'
 alias gaa='git add --all'
 alias gcpn='git cherry-pick --no-commit'
+alias gfa='git fetch --all --prune'
+alias grv='git remote -v'
 alias gst='git status'
+alias gsw='git switch'
+alias gswc='git switch -c'
 alias gswm='git switch main'
 alias gswd='git switch develop'
 
