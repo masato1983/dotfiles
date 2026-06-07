@@ -144,9 +144,6 @@ return {
       settings = {
         validate = "on",
         packageManager = "npm",
-        experimental = {
-          useFlatConfig = true,
-        },
         run = "onType",
       },
     })
