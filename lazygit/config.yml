@@ -1,3 +1,6 @@
 gui:
     # One of 'auto' (default) | 'en' | 'zh-CN' | 'zh-TW' | 'pl' | 'nl' | 'ja' | 'ko' | 'ru'
     language: en
+os:
+    # Open files with Neovim so its config is loaded (instead of bare vi/vim).
+    editPreset: nvim
