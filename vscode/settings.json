@@ -17,7 +17,7 @@
     "prettier.singleQuote": true,
     "[astro][html][javascript][json][jsonc][markdown][yaml][yml][scss]": {
         "editor.formatOnSave": true,
-        "editor.defaultFormatter": "esbenp.prettier-vscode"
+        "editor.defaultFormatter": "esbenp.prettier-vscode",
     },
 
     // shellcheck
@@ -26,7 +26,7 @@
     // shfmt
     "shfmt.executablePath": "/opt/homebrew/bin/shfmt",
     "[shellscript]": {
-        "editor.formatOnSave": true
+        "editor.formatOnSave": true,
     },
 
     // stylelint
@@ -34,7 +34,7 @@
     "scss.validate": false,
     "stylelint.validate": ["scss"],
     "editor.codeActionsOnSave": {
-        "source.fixAll.stylelint": "explicit"
+        "source.fixAll.stylelint": "explicit",
     },
 
     // eslint
@@ -48,13 +48,13 @@
         "editor.quickSuggestions": {
             "comments": "off",
             "strings": "off",
-            "other": "on"
-        }
+            "other": "on",
+        },
     },
 
     // extension
     "extensions.experimental.affinity": {
-        "asvetliakov.vscode-neovim": 1
+        "asvetliakov.vscode-neovim": 1,
     },
 
     // terminal
@@ -85,35 +85,36 @@
         "editor.quickSuggestions": {
             "other": true,
             "comments": false,
-            "strings": true
+            "strings": true,
         },
-        "editor.defaultFormatter": "redhat.vscode-yaml"
+        "editor.defaultFormatter": "redhat.vscode-yaml",
     },
     "[github-actions-workflow]": {
-        "editor.defaultFormatter": "redhat.vscode-yaml"
+        "editor.defaultFormatter": "redhat.vscode-yaml",
     },
     "git.enableSmartCommit": true,
     "chat.viewSessions.orientation": "stacked",
     "docker.extension.enableComposeLanguageServer": false,
     "chat.tools.terminal.autoApprove": {
-        "rg": true
+        "rg": true,
     },
     "amp.url": "https://ampcode.com/",
     "editor.wordBasedSuggestions": "off",
     "amp.tab.enabled": true,
     "workbench.sideBar.location": "right",
     "github.copilot.enable": {
-        "*": false
+        "*": false,
     },
     "amp.dangerouslyAllowAll": true,
-    "workbench.colorTheme": "Catppuccin Latte",
+    "workbench.colorTheme": "Catppuccin Mocha",
     "chat.tools.urls.autoApprove": {
         "https://code.visualstudio.com": true,
         "https://github.com/microsoft/vscode/wiki/*": true,
         "https://photoswipe.com": {
             "approveRequest": false,
-            "approveResponse": true
+            "approveResponse": true,
         },
-        "https://getuikit.com": true
-    }
+        "https://getuikit.com": true,
+    },
+    "claudeCode.preferredLocation": "panel",
 }
