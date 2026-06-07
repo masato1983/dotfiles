@@ -11,7 +11,7 @@
 	gpgsign = true
 
 [core]
-    pager = delta
+	pager = hunk pager
     editor = /opt/homebrew/bin/nvim
 	excludesfile = /Users/masato/.gitignore_global
 
@@ -40,44 +40,6 @@
 
 [includeIf "gitdir:~/Glide/projects/"]
     path = ~/Glide/projects/.gitconfig
-
-[interactive]
-    diffFilter = delta --color-only
-
-[delta]
-    syntax-theme = Catppuccin-mocha
-    navigate = true
-    features = decorations
-    side-by-side = true
-
-[delta "interactive"]
-    keep-plus-minus-markers = false
-
-[delta "decorations"]
-    commit-decoration-style = blue ol
-    commit-style = raw
-    file-style = blue
-    hunk-header-decoration-style = blue box
-    hunk-header-file-style = red
-    hunk-header-line-number-style = blue
-    hunk-header-style = line-number syntax
-    line-numbers-minus-style = red
-    line-numbers-zero-style = gray
-    line-numbers-plus-style = green
-
-[diff]
-    tool = vscode
-    colorMoved = default
-
-[difftool "vscode"]
-    cmd = code --wait --diff $LOCAL $REMOTE
-
-[merge]
-    tool = vscode
-    confilictstyle = diff3
-
-[mergetool "vscode"]
-	cmd = code --wait $MERGED
 
 [pull]
 	rebase = false
