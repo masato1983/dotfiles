@@ -1,2 +1,3 @@
 export XDG_CONFIG_HOME="${XDG_CONFIG_HOME:-$HOME/.config}"
 export ZDOTDIR="$XDG_CONFIG_HOME/zsh"
+export GIT_CONFIG_GLOBAL="$XDG_CONFIG_HOME/git/config"

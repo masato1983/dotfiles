@@ -13,7 +13,7 @@
 [core]
 	pager = hunk pager
     editor = /opt/homebrew/bin/nvim
-	excludesfile = /Users/masato/.gitignore_global
+	excludesfile = ~/.config/git/ignore
 
 [pager]
     tag = false

@@ -18,11 +18,21 @@ fi
 # シンボリックリンクを作成します。
 ####################################################################################################
 
-# git
-if [ ! -f ~/.gitconfig ]; then
-    ln -s ~/.dotfiles/git/.gitconfig ~/.gitconfig
+# git (XDG: ~/.config/git/{config,ignore}, GIT_CONFIG_GLOBAL は .zshenv で設定)
+if [ ! -d ~/.config/git ]; then
+    mkdir -p ~/.config/git
+fi
+
+if [ ! -e ~/.config/git/config ]; then
+    ln -s ~/.dotfiles/git/config ~/.config/git/config
 else
-    echo "Error: File ~/.gitconfig already exists."
+    echo "Error: File ~/.config/git/config already exists."
+fi
+
+if [ ! -e ~/.config/git/ignore ]; then
+    ln -s ~/.dotfiles/git/ignore ~/.config/git/ignore
+else
+    echo "Error: File ~/.config/git/ignore already exists."
 fi
 
 if [ ! -f ~/Glide/.gitignore ]; then
