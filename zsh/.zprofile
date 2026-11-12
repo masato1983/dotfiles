@@ -1,6 +1,5 @@
-emulate sh
-source ~/.profile
-emulate zsh
+# sh の動作は .profile を読む間だけにする。emulate zsh で戻すと、.zshenv の setopt も既定値に戻る。
+emulate sh -c 'source ~/.profile'
 
 eval "$(/usr/local/bin/brew shellenv)"
 
