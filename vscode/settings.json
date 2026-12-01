@@ -76,8 +76,6 @@
     "explorer.compactFolders": false,
     "diffEditor.ignoreTrimWhitespace": false,
     "workbench.tree.stickyScrollMaxItemCount": 2,
-    "github.copilot.editor.enableAutoCompletions": true,
-    "github.copilot.nextEditSuggestions.enabled": false,
     "[dockercompose]": {
         "editor.insertSpaces": true,
         "editor.tabSize": 2,
@@ -102,9 +100,6 @@
     "editor.wordBasedSuggestions": "off",
     "amp.tab.enabled": true,
     "workbench.sideBar.location": "right",
-    "github.copilot.enable": {
-        "*": false,
-    },
     "amp.dangerouslyAllowAll": true,
     "workbench.colorTheme": "Catppuccin Mocha",
     "chat.tools.urls.autoApprove": {
