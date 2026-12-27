@@ -7,6 +7,9 @@
 [commit]
 	gpgsign = true
 
+[checkout]
+	defaultRemote = origin
+
 [tag]
 	gpgsign = true
 
