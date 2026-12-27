@@ -11,7 +11,6 @@ alias dotfiles='cd ~/.dotfiles'
 alias kapture='cd ~/Movies/Kaptures'
 alias trash='cd ~/.local/share/Trash'
 alias icloud='cd ~/Library/Mobile\ Documents/com~apple~CloudDocs'
-alias mamp='cd /Applications/MAMP'
 
 # echo
 alias exitcode='echo $?'
