@@ -93,6 +93,17 @@ return {
       filetypes = { "json" },
     })
 
+    vim.lsp.config("intelephense", {
+      on_init = function(client)
+        local project_settings = require("neoconf").get("vscode.intelephense", {}, { file = client.root_dir })
+
+        client.settings = vim.tbl_deep_extend("force", client.settings or {}, {
+          intelephense = project_settings,
+        })
+        client.config.settings = client.settings
+      end,
+    })
+
     vim.lsp.config("emmet_language_server", {
       filetypes = { "html", "php", "css", "scss" },
       init_options = { extensionsPath = { vim.fn.getcwd() .. "/" } },
