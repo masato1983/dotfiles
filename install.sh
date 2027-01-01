@@ -55,6 +55,9 @@ fi
 
 if [ ! -e ~/.config/zsh ]; then
     ln -s ~/.dotfiles/zsh ~/.config/zsh
+elif [ -d ~/.config/zsh ] && [ ! -L ~/.config/zsh ] && [ ! -e ~/.config/zsh/.zshenv ] && [ ! -L ~/.config/zsh/.zshenv ]; then
+    # Child shells inherit ZDOTDIR and look here instead of ~/.zshenv.
+    ln -s ~/.dotfiles/zsh/.zshenv ~/.config/zsh/.zshenv
 else
     echo "Error: File or directory ~/.config/zsh already exists."
 fi
